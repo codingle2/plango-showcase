@@ -1,7 +1,10 @@
-
 # PlanGo Engineering Showcase
 
 <div align="center">
+
+<div align="right">
+  <sub>👨‍💻 Solo Developer Project(1인 개발)</sub>
+</div>
 
 ### 나만의 일정과 목표를 관리하는 올인원 플래너
 
@@ -10,9 +13,19 @@
 <a href="https://plangoweb-production.up.railway.app/">
   <img src="https://img.shields.io/badge/🌐_Web_Service-2563EB?style=for-the-badge" />
 </a>
+
 <a href="#">
   <img src="https://img.shields.io/badge/📱_Mobile-Coming_Soon-999999?style=for-the-badge" />
 </a>
+
+<br/>
+
+| Platform | Development Status |
+|:---:|:---|
+| Web | 🟡 CBT (Alpha Test) |
+| Server | 🟡 Alpha Test |
+| Android | 🔵 In Development |
+| iOS | 🔵 In Development |
 
 <br/>
 
