@@ -1,0 +1,23 @@
+flowchart LR
+  User["사용자"]
+  Operator["운영자"]
+  subgraph Clients["클라이언트"]
+    Web["Web<br/>Vue 3"]
+    Mobile["Mobile<br/>Flutter"]
+    Admin["Admin<br/>Vue 3"]
+  end
+  Local[("기기 DB<br/>SQLite")]
+  API["Server<br/>NestJS"]
+  DB[("PostgreSQL<br/>Supabase")]
+  Auth["로그인<br/>Supabase Auth"]
+  Pay["결제 대행사<br/>앱 스토어"]
+  User --> Web
+  User --> Mobile
+  Operator --> Admin
+  Mobile <--> Local
+  Web --> API
+  Mobile --> API
+  Admin --> API
+  API --> DB
+  API --> Pay
+  Clients -. "로그인만 직접 연결" .-> Auth

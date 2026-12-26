@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Repo["모노레포 (비공개)"]
+    WebSrc["apps/web"]
+    AdminSrc["apps/admin"]
+    ApiSrc["apps/api"]
+    MobileSrc["apps/mobile"]
+    Sql["DB migration"]
+  end
+  subgraph Undecided["배포 대상 (호스팅 서비스 미정)"]
+    WebHost["정적 호스팅"]
+    AdminHost["정적 호스팅<br/>Web과 다른 주소"]
+    Node["Node.js 22 서버"]
+  end
+  Store["App Store<br/>Google Play"]
+  Supabase[("Supabase<br/>PostgreSQL · Auth")]
+  WebSrc -. "정적 파일" .-> WebHost
+  AdminSrc -. "정적 파일" .-> AdminHost
+  ApiSrc -. "서버 빌드" .-> Node
+  MobileSrc -. "앱 번들" .-> Store
+  Sql -- "사람이 직접 적용" --> Supabase
+  Node -.-> Supabase

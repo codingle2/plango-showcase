@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph W["Web: 온라인 우선"]
+    WebStore["Pinia<br/>메모리"] --> Diff["마지막 저장과 비교"]
+  end
+  subgraph A["Admin: 조회와 조치"]
+    Query["주소에 담은<br/>조회 조건"]
+    Action["사유를 적은<br/>변경 요청"]
+  end
+  subgraph M["Mobile: Offline-First"]
+    Store["화면 상태"] --> Items[("일정 데이터<br/>SQLite")]
+    Store --> Outbox[("Outbox<br/>SQLite")]
+    Outbox --> Sync["Sync Service"]
+    Sync --> Items
+  end
+  API["Server<br/>검증 · 규칙 · 트랜잭션"]
+  DB[("PostgreSQL")]
+  Diff -- "바뀐 항목" --> API
+  Query --> API
+  Action --> API
+  Sync <-- "보내고, 바뀐 것만 받기" --> API
+  API <--> DB
