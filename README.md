@@ -4,6 +4,31 @@
 
 Web, Admin, Mobile, Server로 이루어진 PlanGo를 **어떻게 설계했고, 무엇을 얻기 위해 무엇을 포기했는지** 정리한 저장소입니다. 서비스의 소스 코드는 비공개이며, 설계를 뒷받침하는 파일 7개만 원본 그대로 옮겼습니다.
 
+<div align="center">
+
+<a href="https://plangoweb-production.up.railway.app/">
+  <img src="./assets/mainimage.png" width="100%" alt="PlanGo Preview" />
+</a>
+
+<a href="#">
+  <img src="./assets/appimage.png" width="100%" alt="PlanGo Preview" />
+</a>
+app은 현재 개발중입니다.
+
+### 나만의 일정과 목표를 관리하는 올인원 플래너
+
+일정 관리부터 목표 설정까지, 하나의 공간에서.
+
+<a href="https://plangoweb-production.up.railway.app/">
+  <img src="https://img.shields.io/badge/🌐_Web_Service-2563EB?style=for-the-badge" />
+</a>
+<a href="#">
+  <img src="https://img.shields.io/badge/📱_Mobile-Coming_Soon-999999?style=for-the-badge" />
+</a>
+
+</div>
+
+
 | 처음 오셨다면 | |
 | --- | --- |
 | 서비스가 궁금할 때 | [PlanGo 플랫폼 소개](PLATFORM.md) |
