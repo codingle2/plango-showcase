@@ -10,10 +10,6 @@
 
 일정 관리부터 목표 설정까지, 하나의 공간에서.
 
-(테스트가 있어 구글 로그인 막아놨습니다. 카카오만 가능)<br>
-(테스트가 있어 구글 로그인 막아놨습니다. 카카오만 가능)<br>
-(테스트가 있어 구글 로그인 막아놨습니다. 카카오만 가능)<br>
-
 <a href="https://plangoweb-production.up.railway.app/">
   <img src="https://img.shields.io/badge/🌐_Web_Service-2563EB?style=for-the-badge" />
 </a>
